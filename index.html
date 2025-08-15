@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VF大作战 - 官方下载站</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="VF大作战 - 基于Visual Foxpro灵感的数据库管理系统游戏，支持Windows、Linux、Android平台">
+    <meta name="keywords" content="VF大作战,游戏,数据库,Visual Foxpro,下载,Windows,Linux,Android">
+    <meta name="author" content="河北墨麒麟">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景动画 -->
+    <div class="background-animation">
+        <div class="stars"></div>
+        <div class="twinkling"></div>
+        <div class="clouds"></div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-gamepad"></i>
+                <span>VF大作战</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#download">下载</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主页区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="glitch" data-text="VF大作战">VF大作战</h1>
+                <p class="hero-subtitle">基于Visual Foxpro灵感的数据库管理系统游戏</p>
+                <div class="hero-description">
+                    <p>体验数据库管理的乐趣，与可爱的小狐狸一起探索数据世界</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#download" class="btn btn-primary">
+                        <i class="fas fa-download"></i>
+                        立即下载
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i>
+                        了解更多
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="fox-mascot">
+                    <i class="fas fa-paw" style="font-size: 8rem; color: #ff6b35; animation: foxBounce 3s ease-in-out infinite;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 下载区域 -->
+    <section id="download" class="download-section">
+        <div class="container">
+            <h2 class="section-title">下载游戏</h2>
+            <p class="section-subtitle">选择你的平台，开始VF大作战之旅</p>
+            
+            <div class="platforms-grid">
+                <!-- Windows -->
+                <div class="platform-card windows">
+                    <div class="platform-icon">
+                        <i class="fab fa-windows"></i>
+                    </div>
+                    <h3>Windows</h3>
+                    <p>支持Windows 10/11</p>
+                    <div class="download-info">
+                        <span class="version">v1.5</span>
+                        <span class="size">约93MB</span>
+                    </div>
+                    <a href="Vf大作战v1.5版.exe" class="download-btn" download>
+                        <i class="fas fa-download"></i>
+                        下载Windows版
+                    </a>
+                    <div class="install-steps">
+                        <h4>安装说明：</h4>
+                        <ol>
+                            <li>下载.exe文件</li>
+                            <li>双击运行安装程序</li>
+                            <li>按照提示完成安装</li>
+                            <li>开始游戏！</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Linux -->
+                <div class="platform-card linux">
+                    <div class="platform-icon">
+                        <i class="fab fa-linux"></i>
+                    </div>
+                    <h3>Linux</h3>
+                    <p>支持ARM和x86架构</p>
+                    <div class="download-info">
+                        <span class="version">v1.5</span>
+                        <span class="size">ARM: 25MB | x86: 26MB</span>
+                    </div>
+                    <a href="Linux-arm64.zip" class="download-btn" download>
+                        <i class="fas fa-download"></i>
+                        下载Linux ARM版
+                    </a>
+                    <a href="Linux-x86_64.zip" class="download-btn" download style="margin-top: 10px;">
+                        <i class="fas fa-download"></i>
+                        下载Linux x86_64版
+                    </a>
+                    <div class="install-steps">
+                        <h4>安装说明：</h4>
+                        <ol>
+                            <li>根据您的架构选择对应的zip文件</li>
+                            <li>下载并解压到任意目录</li>
+                            <li>打开终端进入解压目录</li>
+                            <li>运行命令：<code>chmod +x Vf大作战v1.5版.sh</code></li>
+                            <li>运行命令：<code>./Vf大作战v1.5版.sh</code></li>
+                            <li>开始游戏！</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Android -->
+                <div class="platform-card android">
+                    <div class="platform-icon">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <h3>Android</h3>
+                    <p>支持Android 6.0+</p>
+                    <div class="download-info">
+                        <span class="version">v1.5</span>
+                        <span class="size">约29MB</span>
+                    </div>
+                    <a href="Vf大作战v1.5版.apk" class="download-btn" download>
+                        <i class="fas fa-download"></i>
+                        下载Android版
+                    </a>
+                    <div class="install-steps">
+                        <h4>安装说明：</h4>
+                        <ol>
+                            <li>下载.apk文件</li>
+                            <li>允许安装未知来源应用</li>
+                            <li>点击安装</li>
+                            <li>开始游戏！</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="system-requirements">
+                <h3>系统要求</h3>
+                <div class="requirements-grid">
+                    <div class="requirement">
+                        <h4>Windows</h4>
+                        <ul>
+                            <li>Windows 10 或更高版本</li>
+                            <li>4GB RAM</li>
+                            <li>2GB 可用存储空间</li>
+                        </ul>
+                    </div>
+                    <div class="requirement">
+                        <h4>Linux</h4>
+                        <ul>
+                            <li>Ubuntu 18.04+ / CentOS 7+</li>
+                            <li>4GB RAM</li>
+                            <li>2GB 可用存储空间</li>
+                        </ul>
+                    </div>
+                    <div class="requirement">
+                        <h4>Android</h4>
+                        <ul>
+                            <li>Android 6.0 或更高版本</li>
+                            <li>2GB RAM</li>
+                            <li>100MB 可用存储空间</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于区域 -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">关于游戏</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>游戏背景</h3>
+                    <p>VF大作战是一款基于Visual Foxpro数据库管理系统灵感开发的游戏。在职业高中学习数据库管理时，我深深被Visual Foxpro的魅力所吸引，因此创作了这款游戏来纪念那段学习时光。</p>
+                    
+                    <h3>游戏特色</h3>
+                    <ul>
+                        <li>🎮 数据库管理游戏化体验</li>
+                        <li>🦊 可爱的小狐狸吉祥物陪伴</li>
+                        <li>💾 学习数据库操作的同时享受游戏乐趣</li>
+                        <li>🎯 多平台支持，随时随地畅玩</li>
+                        <li>🚀 简洁易用的操作界面</li>
+                    </ul>
+
+                    <h3>开发理念</h3>
+                    <p>将复杂的技术概念转化为有趣的游戏体验，让学习变得轻松愉快。小狐狸作为吉祥物，象征着智慧和敏捷，陪伴玩家在数据库的世界中探索成长。</p>
+                </div>
+                <div class="about-visual">
+                    <div class="game-screenshot">
+                        <img src="游戏演示.png" alt="VF大作战游戏演示" class="game-demo-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系区域 -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">联系作者</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-weixin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>微信</h4>
+                            <p>DXH08060927</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-qq"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>QQ</h4>
+                            <p>3878919117</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/MSDOS-Signal?tab=repositories" target="_blank">@MSDOS-Signal</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="author-info">
+                    <h3>关于作者</h3>
+                    <p>河北墨麒麟，一名热爱计算机的大学生。擅长React、Vue、Node.js、Spring Boot等技术栈。</p>
+                    <p>致力于将技术知识与游戏化体验相结合，创造有趣且富有教育意义的作品。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>VF大作战</h4>
+                    <p>基于Visual Foxpro数据库灵感的游戏</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#download">下载</a></li>
+                        <li><a href="#about">关于</a></li>
+                        <li><a href="#contact">联系</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>支持平台</h4>
+                    <ul>
+                        <li><i class="fab fa-windows"></i> Windows</li>
+                        <li><i class="fab fa-linux"></i> Linux</li>
+                        <li><i class="fab fa-android"></i> Android</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 VF大作战. 由河北墨麒麟制作. 保留所有权利.</p>
+                <p class="footer-note">注意：作者不喜欢苹果，因此不提供iOS和macOS版本</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

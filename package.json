@@ -1,0 +1,42 @@
+{
+  "name": "vf-battle-website",
+  "version": "1.0.0",
+  "description": "VF大作战官方网站 - 基于Visual Foxpro灵感的数据库管理系统游戏下载站",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 8000",
+    "dev": "npx serve . -p 8000",
+    "build": "echo '静态网站，无需构建'",
+    "deploy": "echo '请将文件上传到您的托管服务'"
+  },
+  "keywords": [
+    "game",
+    "database",
+    "visual-foxpro",
+    "download",
+    "website",
+    "static"
+  ],
+  "author": {
+    "name": "河北墨麒麟",
+    "email": "contact@example.com",
+    "url": "https://github.com/MSDOS-Signal"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MSDOS-Signal/vf-battle-website.git"
+  },
+  "homepage": "https://github.com/MSDOS-Signal/vf-battle-website#readme",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
