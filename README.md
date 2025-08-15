@@ -1,5 +1,5 @@
 # VF大作战 - 官方下载站
-
+[游戏本体开源](https://github.com/MSDOS-Signal/godotvfgame/tree/main)
 
 ## 🎯 游戏信息
 
